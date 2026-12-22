@@ -1,0 +1,11 @@
+AG QR V1.1 — Bağımsız mobil web uygulaması
+1. ZIP dosyasını açın. Bilgisayarda index.html dosyasını çift tıklayıp örnek fişi deneyebilirsiniz.
+2. Kamera testi için klasörde terminal açın: python -m http.server 8000
+   Bilgisayarda http://localhost:8000 adresini açın. Telefonun yerel IP üzerinden HTTP erişimi kameraya izin vermeyebilir.
+3. Telefon kurulumu için bu klasörün içindeki tüm dosyaları ayrı bir HTTPS statik web adresinde yayınlayın. Veritabanı veya AG Cloud bağlantısı yoktur.
+4. Android Chrome: menü > Ana ekrana ekle / Uygulamayı yükle. iPhone Safari: Paylaş > Ana Ekrana Ekle.
+5. İlk internetli açılışta QR okuyucu kütüphanesi (jsQR 1.4.0) CDN'den önbelleğe alınır. İnterneti kapatmadan önce gerçek QR ile okuyucuyu test edin. Tarayıcı önbelleği silinirse yeniden bağlantı gerekebilir.
+6. E1 formatı yüklenen QR'dan çıkarılmıştır. 4/4 alanı ve diğer bilinmeyen alanlar ham halde tutulmuştur; Delphi QR üretim kodu ile anlamları doğrulanmalıdır. Örnek düğmesi anonim test verisi kullanır.
+Not: Kamera ve iOS/Android cihaz testi henüz yapılmadı. Okuyucu kütüphanesi bu ortamda indirilemediği için CDN üzerinden yüklenmektedir. QR bilgileri uygulama tarafından sunucuya gönderilmez.
+
+V1.1: E1 alanları Delphi EbisQROlustur fonksiyonuna göre eşleştirildi.
